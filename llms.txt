@@ -1,0 +1,28 @@
+# CalcHub — Free Korean & English Money Calculators
+
+> CalcHub is a static site of free, browser-only calculators. Korean pages (/ko/) cover Korean statutory rules (2027 minimum wage, weekly holiday allowance, four insurances, savings tax, 2026 year-end credit-card income deduction). English pages (/en/) cover compound interest, loan/mortgage payments, salary↔hourly conversion and freelance rates. No account, no tracking of calculator inputs.
+
+All calculations run client-side in JavaScript. Results are estimates, not legal, tax or financial advice.
+
+## Korean calculators (/ko/)
+
+- [2027 최저임금·주휴수당·실수령액 계산기](https://dho8170542.github.io/ko/wage-calculator/): 2027 최저시급 10,700원(고용노동부고시 제2026-60호) 기준 주휴수당, 월 환산액(209시간), 2027년 4대보험(국민연금 5.0%, 건강보험 3.595%, 장기요양 건보료의 13.90%, 고용보험 0.9%)과 근로소득세 추정 공제 후 실수령액. 3.3% 사업소득 원천징수 비교.
+- [대출 이자·원리금 상환 계산기](https://dho8170542.github.io/ko/loan-calculator/): 원리금균등·원금균등·만기일시 상환 방식의 월 납입금, 총 이자, 연차별 스케줄, 잔액 차트.
+- [복리·적금 만기 수령액 계산기](https://dho8170542.github.io/ko/savings-calculator/): 월 복리·단리 적금식, 일반과세 15.4%·세금우대 9.5%·비과세 비교.
+- [신용카드·체크카드 연말정산 소득공제 계산기](https://dho8170542.github.io/ko/card-tax-calculator/): 2026년 귀속 조세특례제한법 제126조의2 — 총급여 25% 문턱, 공제율(15/30/40%), 자녀 수 한도, 추가공제.
+
+## English calculators (/en/)
+
+- [Compound Interest Calculator](https://dho8170542.github.io/en/compound-interest/): principal, monthly contribution, annual rate, years, compounding frequency (daily to annual) → final balance, total interest, effective annual yield, yearly chart.
+- [Loan & Mortgage Payment Calculator](https://dho8170542.github.io/en/loan-payment/): loan amount, APR, term → monthly payment, total interest, yearly amortization schedule, extra-payment savings.
+- [Salary to Hourly / Hourly to Salary Calculator](https://dho8170542.github.io/en/salary-to-hourly/): convert between hourly, daily, weekly, biweekly, semimonthly, monthly and annual pay; overtime rates.
+- [Freelance Rate & Margin Calculator](https://dho8170542.github.io/en/freelance-rate/): target take-home pay, expenses, tax buffer, profit margin, billable hours → hourly, day, week and project rates.
+
+## Site pages
+
+- [Language hub](https://dho8170542.github.io/): choose 한국어 or English.
+- [About (ko)](https://dho8170542.github.io/ko/about/) · [About (en)](https://dho8170542.github.io/en/about/)
+- [Privacy Policy (ko)](https://dho8170542.github.io/ko/privacy/) · [Privacy Policy (en)](https://dho8170542.github.io/en/privacy/)
+- [Terms (ko)](https://dho8170542.github.io/ko/terms/) · [Terms (en)](https://dho8170542.github.io/en/terms/)
+- [Contact (ko)](https://dho8170542.github.io/ko/contact/) · [Contact (en)](https://dho8170542.github.io/en/contact/)
+- Sitemap: https://dho8170542.github.io/sitemap.xml

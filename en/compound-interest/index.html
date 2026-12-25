@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compound Interest Calculator — Monthly Contributions &amp; Chart | CalcHub</title>
+<meta name="description" content="Free compound interest calculator: enter principal, monthly contribution, annual rate, years and compounding frequency to see final balance, total interest, effective annual yield and a year-by-year chart.">
+<link rel="canonical" href="https://dho8170542.github.io/en/compound-interest/">
+<link rel="alternate" hreflang="ko" href="https://dho8170542.github.io/ko/savings-calculator/">
+<link rel="alternate" hreflang="en" href="https://dho8170542.github.io/en/compound-interest/">
+<link rel="alternate" hreflang="x-default" href="https://dho8170542.github.io/">
+<meta name="robots" content="index,follow">
+<meta property="og:site_name" content="CalcHub">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Compound Interest Calculator — Monthly Contributions &amp; Chart | CalcHub">
+<meta property="og:description" content="Free compound interest calculator: enter principal, monthly contribution, annual rate, years and compounding frequency to see final balance, total interest, effective annual yield and a year-by-year chart.">
+<meta property="og:url" content="https://dho8170542.github.io/en/compound-interest/">
+<meta property="og:image" content="https://dho8170542.github.io/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Compound Interest Calculator — Monthly Contributions &amp; Chart | CalcHub">
+<meta name="twitter:description" content="Free compound interest calculator: enter principal, monthly contribution, annual rate, years and compounding frequency to see final balance, total interest, effective annual yield and a year-by-year chart.">
+<meta name="twitter:image" content="https://dho8170542.github.io/assets/img/og-cover.png">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/favicon.svg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<!-- Google AdSense (심사 승인 후 활성화): 승인되면 아래 주석을 풀고 ads.js 의 enabled 를 true 로 바꾸세요. -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script>(function(){try{var t=localStorage.getItem('calchub-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Compound Interest Calculator","description":"Free compound interest calculator: enter principal, monthly contribution, annual rate, years and compounding frequency to see final balance, total interest, effective annual yield and a year-by-year chart.","url":"https://dho8170542.github.io/en/compound-interest/","applicationCategory":"FinanceApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"CalcHub","url":"https://dho8170542.github.io/"},"featureList":["Final balance with monthly contributions","Compounding frequency options (daily to annual)","Effective annual yield","Year-by-year table and growth chart"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dho8170542.github.io/en/"},{"@type":"ListItem","position":2,"name":"Compound Interest Calculator"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between the annual rate and the effective annual yield (EAR)?","acceptedAnswer":{"@type":"Answer","text":"The annual rate is the nominal rate you are quoted. The effective annual yield is what you actually earn after compounding within the year: EAR = (1 + r÷m)^m − 1 , where m is the number of compounding periods per year. A 6% rate compounded monthly has an EAR of 6.17%; compounded daily it is 6.18%. The calculator shows both so you can compare offers that quote compounding differently."}},{"@type":"Question","name":"How often should interest compound?","acceptedAnswer":{"@type":"Answer","text":"Choose the frequency stated in your account terms. Savings accounts and CDs usually compound daily or monthly; bonds often pay semiannually; some older accounts compound annually. More frequent compounding earns slightly more at the same nominal rate — but the stated rate matters far more than the frequency. With monthly contributions, the calculator converts your annual rate into an equivalent monthly rate so every frequency stays comparable."}},{"@type":"Question","name":"What if I contribute at the beginning of the month instead of the end?","acceptedAnswer":{"@type":"Answer","text":"Beginning-of-month contributions earn one extra month of interest on every deposit, so the final balance is higher: each contribution is multiplied by (1 + monthly rate) relative to the end-of-month result. Use the “Beginning of month” option to model a deposit made on payday."}},{"@type":"Question","name":"Does the result include taxes or inflation?","acceptedAnswer":{"@type":"Answer","text":"No. The result is a pre-tax, nominal balance. Interest is taxable in most countries, and inflation reduces purchasing power — a common rule of thumb is to subtract inflation from the return to estimate real growth. For a tax-adjusted comparison, use a net rate (for example, 5% × (1 − your marginal tax rate))."}},{"@type":"Question","name":"How accurate is the calculator for long periods?","acceptedAnswer":{"@type":"Answer","text":"It uses the standard future-value formula and is mathematically exact for a fixed rate with regular monthly contributions. Real accounts may round interest to the cent each period, apply tiered rates, charge fees, or change the rate over time — so treat long-run results as an estimate and check your account statement."}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../en/"><svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="url(#bg)"/><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#115e8c"/></linearGradient></defs><rect x="9" y="8" width="22" height="9" rx="2.5" fill="#fff" fill-opacity=".92"/><rect x="9" y="20" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="16.9" y="20" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="24.8" y="20" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="9" y="27.2" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="16.9" y="27.2" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="24.8" y="27.2" width="6.2" height="5.4" rx="1.6" fill="#2dd4bf"/></svg><span>CalcHub</span><span class="brand__tag"><span>Free money</span><span>calculators</span></span></a><nav class="site-nav" id="site-nav" aria-label="Main"><a href="../../en/" aria-current="page">Calculators</a><a href="../../en/about/">About</a><a href="../../en/contact/">Contact</a></nav><div class="header-actions"><a class="lang-switch" href="../../ko/savings-calculator/" hreflang="ko" lang="ko">English</a><button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" data-label-dark="Switch to dark mode" data-label-light="Switch to light mode" aria-label="Switch to dark mode"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header>
+
+<main id="main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><div class="wrap"><ol><li><a href="../../en/">Home</a></li><li aria-current="page">Compound Interest Calculator</li></ol></div></nav>
+  <section class="hero wrap">
+    <span class="eyebrow">Compound interest · Monthly contributions</span>
+    <h1>Compound Interest Calculator</h1>
+    <p class="lede">Enter a starting principal, monthly contribution, annual interest rate, time horizon and compounding frequency. The calculator shows your <strong>final balance</strong>, total contributions, total interest earned, the effective annual yield and a year-by-year growth chart.</p>
+  </section>
+
+  <div class="wrap"><aside class="ad-slot" data-ad-key="top" aria-label="Advertisement"><div class="ad-slot__placeholder">Advertisement</div></aside></div>
+
+  <section class="wrap">
+    <div class="calc-widget">
+      <form id="compound-form" class="calc-form panel" novalidate>
+        <h2 class="panel-title">Your savings plan</h2>
+        <div class="field">
+          <label for="c-principal">Starting principal <span class="unit">USD</span></label>
+          <input id="c-principal" name="principal" type="number" inputmode="decimal" min="0" step="100" value="10000" autocomplete="off">
+          <div class="chips">
+            <button type="button" class="chip" data-set="c-principal:1000">$1,000</button>
+            <button type="button" class="chip" data-set="c-principal:10000">$10,000</button>
+            <button type="button" class="chip" data-set="c-principal:50000">$50,000</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="c-monthly">Monthly contribution <span class="unit">USD / month</span></label>
+          <input id="c-monthly" name="monthlyContribution" type="number" inputmode="decimal" min="0" step="10" value="200" autocomplete="off">
+          <div class="chips">
+            <button type="button" class="chip" data-set="c-monthly:0">$0</button>
+            <button type="button" class="chip" data-set="c-monthly:100">$100</button>
+            <button type="button" class="chip" data-set="c-monthly:200">$200</button>
+            <button type="button" class="chip" data-set="c-monthly:500">$500</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="c-rate">Annual interest rate <span class="unit">%</span></label>
+          <input id="c-rate" name="annualRatePct" type="number" inputmode="decimal" min="0" max="100" step="0.05" value="6" autocomplete="off">
+          <div class="chips">
+            <button type="button" class="chip" data-set="c-rate:4">4%</button>
+            <button type="button" class="chip" data-set="c-rate:5">5%</button>
+            <button type="button" class="chip" data-set="c-rate:6">6%</button>
+            <button type="button" class="chip" data-set="c-rate:7">7%</button>
+            <button type="button" class="chip" data-set="c-rate:8">8%</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="c-years">Time horizon <span class="unit">years</span></label>
+          <input id="c-years" name="years" type="number" inputmode="decimal" min="0" max="80" step="0.5" value="10" autocomplete="off">
+          <div class="chips">
+            <button type="button" class="chip" data-set="c-years:5">5 yrs</button>
+            <button type="button" class="chip" data-set="c-years:10">10 yrs</button>
+            <button type="button" class="chip" data-set="c-years:20">20 yrs</button>
+            <button type="button" class="chip" data-set="c-years:30">30 yrs</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="c-freq">Compounding frequency</label>
+          <select id="c-freq">
+            <option value="12" selected>Monthly (12× per year)</option>
+            <option value="4">Quarterly (4× per year)</option>
+            <option value="2">Semiannually (2× per year)</option>
+            <option value="1">Annually (1× per year)</option>
+            <option value="365">Daily (365× per year)</option>
+          </select>
+        </div>
+        <fieldset class="field">
+          <legend>Contribution timing</legend>
+          <div class="segmented">
+            <label><input type="radio" name="timing" value="end" checked><span>End of month</span></label>
+            <label><input type="radio" name="timing" value="begin"><span>Beginning of month</span></label>
+          </div>
+        </fieldset>
+        <p class="form-note">Everything is calculated in your browser. Nothing you type is sent to a server.</p>
+      </form>
+
+      <section class="calc-results panel" aria-live="polite">
+        <div class="result-hero">
+          <span class="result-label" id="c-final-label">Final balance after 10 years</span>
+          <strong class="result-value" id="c-final">$50,969.84</strong>
+          <span class="result-sub" id="c-final-sub">…</span>
+        </div>
+        <div class="stat-grid">
+          <div class="stat"><span>Total contributions</span><b id="c-contributions">$34,000.00</b></div>
+          <div class="stat"><span>Total interest earned</span><b id="c-interest">$16,969.84</b></div>
+          <div class="stat"><span>Effective annual yield (EAR)</span><b id="c-ear">6.17%</b></div>
+          <div class="stat"><span>Growth on contributions</span><b id="c-growth">49.9%</b></div>
+          <div class="stat"><span>Interest share of final balance</span><b id="c-interest-share">33.3%</b></div>
+        </div>
+
+        <div class="result-block-title">Year-by-year growth</div>
+        <div class="chart" id="c-chart" role="img" aria-label="Year-by-year contributions and interest chart"></div>
+
+        <div class="result-block-title">Annual breakdown</div>
+        <div class="table-wrap table-wrap--scroll">
+          <table class="table">
+            <thead><tr><th scope="col">Year</th><th scope="col">Contributions</th><th scope="col">Interest</th><th scope="col">Balance</th></tr></thead>
+            <tbody id="c-yearly-tbody"></tbody>
+          </table>
+        </div>
+        <p class="source-note" id="c-note"></p>
+        <p class="source-note">Pre-tax, fixed-rate estimate. Interest is compounded at the selected frequency and contributions are assumed to be monthly.</p>
+      </section>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="article">
+      <h2>1. The compound interest formula</h2>
+      <p>Compound interest means you earn interest on your interest. For a lump sum compounded <code>m</code> times a year, the future value is <code>P × (1 + r/m)^(m·t)</code>. When you also add a fixed amount every month, the contributions form an annuity:</p>
+      <div class="formula">i = (1 + r/m)^(m/12) − 1        (equivalent monthly rate)
+N = years × 12                    (number of monthly contributions)
+Future value = P × (1 + i)^N + PMT × ((1 + i)^N − 1) ÷ i
+              + timing adjustment: × (1 + i) if contributions are made at the beginning of the month</div>
+      <p><code>P</code> is your starting principal, <code>r</code> the annual rate and <code>PMT</code> your monthly contribution. Because the calculator converts the annual rate to its equivalent monthly rate, a quarterly or daily compounding choice changes the EAR and therefore every monthly balance.</p>
+
+      <h2>2. Worked example: $10,000 + $200/month at 6% for 10 years</h2>
+      <ul>
+        <li>Contributions: $10,000 + $200 × 120 = <strong>$34,000</strong></li>
+        <li>Final balance: <strong>$50,969.84</strong></li>
+        <li>Interest earned: <strong>$16,969.84</strong> — about 50% on top of what you put in</li>
+        <li>Effective annual yield: 6.17% (the 6% nominal rate compounded monthly)</li>
+      </ul>
+      <p>Now stretch it out: $5,000 to start plus $300 a month at 7% for 20 years grows to <strong>$176,471.69</strong> on total contributions of $77,000 — nearly $100,000 of interest. Time and regular contributions do more work than a small change in rate.</p>
+
+      <h2>3. How much does compounding frequency matter?</h2>
+      <p>For a single $10,000 deposit at 6% over 10 years, with no further contributions:</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Compounding</th><th scope="col">Final balance</th><th scope="col">Effective annual yield</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" class="rowhead">Annually</th><td>$17,908.48</td><td>6.00%</td></tr>
+            <tr><th scope="row" class="rowhead">Semiannually</th><td>$18,061.11</td><td>6.09%</td></tr>
+            <tr><th scope="row" class="rowhead">Quarterly</th><td>$18,140.18</td><td>6.14%</td></tr>
+            <tr><th scope="row" class="rowhead">Monthly</th><td>$18,193.97</td><td>6.17%</td></tr>
+            <tr><th scope="row" class="rowhead">Daily</th><td>$18,220.29</td><td>6.18%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Monthly compounding adds about $285 more than annual compounding over a decade — but switching from a 5% to a 6% rate, compounded monthly, adds about $1,724 ($18,193.97 vs $16,470.09). Watch the rate, the fees and how much you contribute more than the compounding label.</p>
+
+      <h2>4. The Rule of 72 — a quick mental check</h2>
+      <p>Divide 72 by the annual return to estimate the years it takes money to double: at 6% that is about 12 years; at 8%, 9 years; at 3%, 24 years. It is an approximation, but a useful sanity check when comparing scenarios in the calculator.</p>
+
+      <h2>5. Assumptions this calculator makes</h2>
+      <ul>
+        <li>The rate stays fixed for the whole period; no fees, taxes or inflation are applied.</li>
+        <li>Contributions are made once a month at the end (or start) of the month for the full number of months.</li>
+        <li>Interest is credited at the chosen frequency using a nominal annual rate.</li>
+        <li>Balances are shown with two decimal places; the underlying math is done at full precision.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section wrap"><div class="article"><h2 class="section-title">Frequently asked questions</h2><div class="faq"><details><summary>What is the difference between the annual rate and the effective annual yield (EAR)?</summary><div class="faq__a"><p>The annual rate is the <em>nominal</em> rate you are quoted. The effective annual yield is what you actually earn after compounding within the year: <code>EAR = (1 + r÷m)^m − 1</code>, where m is the number of compounding periods per year. A 6% rate compounded monthly has an EAR of 6.17%; compounded daily it is 6.18%. The calculator shows both so you can compare offers that quote compounding differently.</p></div></details><details><summary>How often should interest compound?</summary><div class="faq__a"><p>Choose the frequency stated in your account terms. Savings accounts and CDs usually compound daily or monthly; bonds often pay semiannually; some older accounts compound annually. More frequent compounding earns slightly more at the same nominal rate — but the stated rate matters far more than the frequency. With monthly contributions, the calculator converts your annual rate into an equivalent monthly rate so every frequency stays comparable.</p></div></details><details><summary>What if I contribute at the beginning of the month instead of the end?</summary><div class="faq__a"><p>Beginning-of-month contributions earn one extra month of interest on every deposit, so the final balance is higher: each contribution is multiplied by (1 + monthly rate) relative to the end-of-month result. Use the “Beginning of month” option to model a deposit made on payday.</p></div></details><details><summary>Does the result include taxes or inflation?</summary><div class="faq__a"><p>No. The result is a pre-tax, nominal balance. Interest is taxable in most countries, and inflation reduces purchasing power — a common rule of thumb is to subtract inflation from the return to estimate real growth. For a tax-adjusted comparison, use a net rate (for example, 5% × (1 − your marginal tax rate)).</p></div></details><details><summary>How accurate is the calculator for long periods?</summary><div class="faq__a"><p>It uses the standard future-value formula and is mathematically exact for a fixed rate with regular monthly contributions. Real accounts may round interest to the cent each period, apply tiered rates, charge fees, or change the rate over time — so treat long-run results as an estimate and check your account statement.</p></div></details></div></div></section>
+  <section class="section wrap"><div class="article"><h2 class="section-title">More calculators</h2><div class="related-grid"><a class="related-link" href="../loan-payment/">Loan & Mortgage Payment Calculator<small>Compare a loan's cost against investment growth</small></a><a class="related-link" href="../salary-to-hourly/">Salary to Hourly Calculator<small>Convert your pay to an hourly rate</small></a><a class="related-link" href="../freelance-rate/">Freelance Rate & Margin Calculator<small>Price your work to hit a take-home target</small></a></div></div></section>
+  <div class="wrap"><aside class="ad-slot" data-ad-key="bottom" aria-label="Advertisement"><div class="ad-slot__placeholder">Advertisement</div></aside></div>
+</main>
+
+<footer class="site-footer"><div class="wrap"><div class="footer-grid"><div><div class="footer-brand"><a href="../../en/" style="color:inherit">CalcHub</a></div><p class="footer-text">CalcHub provides free, fast calculators for everyday money decisions — compound interest, loans, pay, and freelance rates. Every calculation runs in your browser; nothing you type is sent to a server.</p></div><div><div class="footer-title">Site</div><ul class="footer-list"><li><a href="../../en/">All calculators</a></li><li><a href="../../en/about/">About</a></li><li><a href="../../en/privacy/">Privacy Policy</a></li><li><a href="../../en/terms/">Terms of Use</a></li><li><a href="../../en/contact/">Contact</a></li></ul></div><div><div class="footer-title">Disclaimer</div><p class="footer-text">Results are estimates based on the inputs you provide and published rules, and are not legal, tax, or financial advice.</p></div></div><div class="footer-bottom"><span>© 2026 CalcHub</span><span>All calculations run locally in your browser.</span></div></div></footer>
+<script src="../../assets/js/core.js" defer></script>
+<script src="../../assets/js/site.js" defer></script>
+<script src="../../assets/js/chart.js" defer></script>
+<script src="../../assets/js/en-compound.js" defer></script>
+<script src="../../assets/js/ads.js" defer></script>
+</body>
+</html>

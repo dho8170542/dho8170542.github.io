@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loan &amp; Mortgage Payment Calculator — Monthly Payment &amp; Amortization | CalcHub</title>
+<meta name="description" content="Free loan and mortgage payment calculator with amortization: enter loan amount, APR and term to get the monthly payment, total interest, yearly schedule and savings from extra payments.">
+<link rel="canonical" href="https://dho8170542.github.io/en/loan-payment/">
+<link rel="alternate" hreflang="ko" href="https://dho8170542.github.io/ko/loan-calculator/">
+<link rel="alternate" hreflang="en" href="https://dho8170542.github.io/en/loan-payment/">
+<link rel="alternate" hreflang="x-default" href="https://dho8170542.github.io/">
+<meta name="robots" content="index,follow">
+<meta property="og:site_name" content="CalcHub">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Loan &amp; Mortgage Payment Calculator — Monthly Payment &amp; Amortization | CalcHub">
+<meta property="og:description" content="Free loan and mortgage payment calculator with amortization: enter loan amount, APR and term to get the monthly payment, total interest, yearly schedule and savings from extra payments.">
+<meta property="og:url" content="https://dho8170542.github.io/en/loan-payment/">
+<meta property="og:image" content="https://dho8170542.github.io/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Loan &amp; Mortgage Payment Calculator — Monthly Payment &amp; Amortization | CalcHub">
+<meta name="twitter:description" content="Free loan and mortgage payment calculator with amortization: enter loan amount, APR and term to get the monthly payment, total interest, yearly schedule and savings from extra payments.">
+<meta name="twitter:image" content="https://dho8170542.github.io/assets/img/og-cover.png">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/favicon.svg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<!-- Google AdSense (심사 승인 후 활성화): 승인되면 아래 주석을 풀고 ads.js 의 enabled 를 true 로 바꾸세요. -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script>(function(){try{var t=localStorage.getItem('calchub-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loan & Mortgage Payment Calculator","description":"Free loan and mortgage payment calculator with amortization: enter loan amount, APR and term to get the monthly payment, total interest, yearly schedule and savings from extra payments.","url":"https://dho8170542.github.io/en/loan-payment/","applicationCategory":"FinanceApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"CalcHub","url":"https://dho8170542.github.io/"},"featureList":["Monthly payment and total interest","Year-by-year amortization schedule","Extra monthly payment savings","Principal vs interest chart"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dho8170542.github.io/en/"},{"@type":"ListItem","position":2,"name":"Loan & Mortgage Payment Calculator"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is a monthly loan payment calculated?","acceptedAnswer":{"@type":"Answer","text":"The calculator uses the standard fixed-rate amortization formula: M = P × r(1+r)^n ÷ ((1+r)^n − 1) , where P is the loan amount, r the monthly interest rate (APR ÷ 12) and n the number of monthly payments. Each payment covers that month's interest plus whatever principal is left — early payments are mostly interest, later ones mostly principal. If the rate is 0%, the payment is simply P ÷ n."}},{"@type":"Question","name":"Does paying a little extra each month really make a difference?","acceptedAnswer":{"@type":"Answer","text":"Yes. Extra payments go straight to principal, so every dollar you add stops accruing interest for the rest of the term. On a $300,000 loan at 6% for 30 years, adding $200 a month cuts the payoff time from 360 to 279 months (almost 7 years earlier) and saves about $91,173 in interest. Even $50 or $100 a month makes a noticeable dent over a long term."}},{"@type":"Question","name":"What is not included in the monthly payment?","acceptedAnswer":{"@type":"Answer","text":"This is the principal-and-interest payment only. A real mortgage payment often also includes property taxes, homeowners insurance, HOA dues and, if your down payment is below 20%, private mortgage insurance (PMI). Closing costs and origination fees are not included either. Budget for those separately — the 28% affordability rule usually refers to the total housing payment including taxes and insurance."}},{"@type":"Question","name":"What is the difference between APR and interest rate?","acceptedAnswer":{"@type":"Answer","text":"The interest rate is the cost of borrowing the principal. The APR (annual percentage rate) also folds in lender fees and points, so it is usually slightly higher and is the better number for comparing loan offers. This calculator treats the APR as the interest rate on the balance; if your quoted APR includes large fees, the effective rate you pay can differ slightly from the lender's amortization schedule."}},{"@type":"Question","name":"Is a 15-year or a 30-year term better?","acceptedAnswer":{"@type":"Answer","text":"A 15-year loan has a higher monthly payment but far less total interest: $300,000 at 6% costs about $347,515 in interest over 30 years versus about $155,683 over 15 years. A 30-year term keeps the payment affordable but costs more overall. To compare, run the 30-year loan once with no extra payment and once with an extra payment that matches the 15-year payment ($2,531.57 − $1,798.65 ≈ $733 extra) — the calculator will show how close you get to 15-year savings while keeping the flexibility of the longer term."}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../en/"><svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="url(#bg)"/><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#115e8c"/></linearGradient></defs><rect x="9" y="8" width="22" height="9" rx="2.5" fill="#fff" fill-opacity=".92"/><rect x="9" y="20" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="16.9" y="20" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="24.8" y="20" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="9" y="27.2" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="16.9" y="27.2" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="24.8" y="27.2" width="6.2" height="5.4" rx="1.6" fill="#2dd4bf"/></svg><span>CalcHub</span><span class="brand__tag"><span>Free money</span><span>calculators</span></span></a><nav class="site-nav" id="site-nav" aria-label="Main"><a href="../../en/" aria-current="page">Calculators</a><a href="../../en/about/">About</a><a href="../../en/contact/">Contact</a></nav><div class="header-actions"><a class="lang-switch" href="../../ko/loan-calculator/" hreflang="ko" lang="ko">English</a><button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" data-label-dark="Switch to dark mode" data-label-light="Switch to light mode" aria-label="Switch to dark mode"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header>
+
+<main id="main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><div class="wrap"><ol><li><a href="../../en/">Home</a></li><li aria-current="page">Loan &amp; Mortgage Payment Calculator</li></ol></div></nav>
+  <section class="hero wrap">
+    <span class="eyebrow">Loan · Mortgage · Amortization</span>
+    <h1>Loan &amp; Mortgage Payment Calculator</h1>
+    <p class="lede">Enter the loan amount, annual rate and term to see the <strong>monthly payment</strong>, total interest and total cost. A year-by-year amortization schedule and chart show where each payment goes, and an optional extra monthly payment shows how much interest and time you would save.</p>
+  </section>
+
+  <div class="wrap"><aside class="ad-slot" data-ad-key="top" aria-label="Advertisement"><div class="ad-slot__placeholder">Advertisement</div></aside></div>
+
+  <section class="wrap">
+    <div class="calc-widget">
+      <form id="eloan-form" class="calc-form panel" novalidate>
+        <h2 class="panel-title">Loan details</h2>
+        <div class="field">
+          <label for="el-principal">Loan amount <span class="unit">USD</span></label>
+          <input id="el-principal" name="principal" type="number" inputmode="decimal" min="0" step="1000" value="300000" autocomplete="off">
+          <div class="chips">
+            <button type="button" class="chip" data-set="el-principal:25000">$25,000 car</button>
+            <button type="button" class="chip" data-set="el-principal:100000">$100,000</button>
+            <button type="button" class="chip" data-set="el-principal:300000">$300,000 home</button>
+            <button type="button" class="chip" data-set="el-principal:500000">$500,000 home</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="el-rate">Annual rate (APR) <span class="unit">%</span></label>
+          <input id="el-rate" name="annualRatePct" type="number" inputmode="decimal" min="0" max="100" step="0.05" value="6" autocomplete="off">
+          <div class="chips">
+            <button type="button" class="chip" data-set="el-rate:5">5%</button>
+            <button type="button" class="chip" data-set="el-rate:6">6%</button>
+            <button type="button" class="chip" data-set="el-rate:6.5">6.5%</button>
+            <button type="button" class="chip" data-set="el-rate:7">7%</button>
+            <button type="button" class="chip" data-set="el-rate:8">8%</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="el-years">Loan term <span class="unit">years</span></label>
+          <input id="el-years" name="termYears" type="number" inputmode="decimal" min="0" max="60" step="0.5" value="30" autocomplete="off">
+          <div class="chips">
+            <button type="button" class="chip" data-set="el-years:5">5 yrs</button>
+            <button type="button" class="chip" data-set="el-years:10">10 yrs</button>
+            <button type="button" class="chip" data-set="el-years:15">15 yrs</button>
+            <button type="button" class="chip" data-set="el-years:30">30 yrs</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="el-extra">Extra monthly payment <span class="unit">USD / month</span></label>
+          <input id="el-extra" name="extraMonthly" type="number" inputmode="decimal" min="0" step="10" value="0" autocomplete="off">
+          <div class="chips">
+            <button type="button" class="chip" data-set="el-extra:0">$0</button>
+            <button type="button" class="chip" data-set="el-extra:50">$50</button>
+            <button type="button" class="chip" data-set="el-extra:100">$100</button>
+            <button type="button" class="chip" data-set="el-extra:200">$200</button>
+            <button type="button" class="chip" data-set="el-extra:500">$500</button>
+          </div>
+          <p class="hint">Optional. Added to principal every month — watch the payoff time and interest drop.</p>
+        </div>
+        <p class="form-note">Everything is calculated in your browser. Nothing you type is sent to a server.</p>
+      </form>
+
+      <section class="calc-results panel" aria-live="polite">
+        <div class="result-hero">
+          <span class="result-label">Monthly payment</span>
+          <strong class="result-value" id="el-payment">$1,798.65</strong>
+          <span class="result-sub" id="el-payment-sub">Principal &amp; interest, 360 monthly payments</span>
+        </div>
+        <div class="stat-grid">
+          <div class="stat"><span>Total interest</span><b id="el-total-interest">$347,514.57</b></div>
+          <div class="stat"><span>Total paid</span><b id="el-total-paid">$647,514.57</b></div>
+          <div class="stat"><span>Payoff time</span><b id="el-payoff">30 yr</b><small id="el-payoff-sub">360 months</small></div>
+          <div class="stat"><span>Interest saved by extra payments</span><b id="el-interest-saved">$0.00</b></div>
+        </div>
+        <div id="el-saved-note" class="notice notice--info"></div>
+
+        <div class="result-block-title">Where your yearly payments go</div>
+        <div class="chart" id="el-chart" role="img" aria-label="Yearly principal and interest chart"></div>
+
+        <div class="result-block-title">Amortization schedule (yearly)</div>
+        <div class="table-wrap table-wrap--scroll">
+          <table class="table">
+            <thead><tr><th scope="col">Year</th><th scope="col">Payments</th><th scope="col">Principal</th><th scope="col">Interest</th><th scope="col">Ending balance</th></tr></thead>
+            <tbody id="el-yearly-tbody"></tbody>
+          </table>
+        </div>
+        <p class="source-note" id="el-note"></p>
+      </section>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="article">
+      <h2>1. The amortization formula</h2>
+      <p>A fixed-rate loan with equal monthly payments is an ordinary annuity. The payment that fully repays the loan over n months is:</p>
+      <div class="formula">r = APR ÷ 12                  (monthly interest rate)
+n = years × 12                 (number of payments)
+Monthly payment M = P × r × (1 + r)^n ÷ ((1 + r)^n − 1)
+
+Each month: interest = remaining balance × r
+            principal repaid = M − interest
+            new balance = remaining balance − principal repaid</div>
+      <p>Early in the term most of each payment is interest; late in the term most of it is principal. That is why an extra payment made early saves far more interest than the same amount paid later.</p>
+
+      <h2>2. Worked example: $300,000 at 6% for 30 years</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Item</th><th scope="col">Amount</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" class="rowhead">Monthly payment (principal &amp; interest)</th><td>$1,798.65</td></tr>
+            <tr><th scope="row" class="rowhead">Total interest over 30 years</th><td>$347,514.57</td></tr>
+            <tr><th scope="row" class="rowhead">Total paid</th><td>$647,514.57</td></tr>
+            <tr><th scope="row" class="rowhead">Year 1 — principal repaid</th><td>$6,151.15</td></tr>
+            <tr><th scope="row" class="rowhead">Year 1 — interest paid</th><td>$17,832.67</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>In the first year, about 74% of your payments go to interest. Keep going and the ratio flips: by the final years, almost every dollar reduces principal.</p>
+
+      <h2>3. The power of an extra payment</h2>
+      <p>Add $200 a month to the same loan and you pay $1,998.65 a month. The loan is gone in <strong>279 months (23 yr 3 mo)</strong> instead of 360 months, and total interest falls from $347,514.57 to <strong>$256,341.13</strong> — a saving of <strong>$91,173.43</strong> and 81 monthly payments. The earlier extra payments start, the bigger the effect.</p>
+
+      <h2>4. Term and rate comparisons</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Scenario</th><th scope="col">Monthly payment</th><th scope="col">Total interest</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" class="rowhead">$300,000 · 6% · 30 years</th><td>$1,798.65</td><td>$347,514.57</td></tr>
+            <tr><th scope="row" class="rowhead">$300,000 · 6% · 15 years</th><td>$2,531.57</td><td>$155,682.69</td></tr>
+            <tr><th scope="row" class="rowhead">$300,000 · 6.5% · 30 years</th><td>$1,896.20</td><td>$382,633.47</td></tr>
+            <tr><th scope="row" class="rowhead">$25,000 car · 7.5% · 5 years</th><td>$500.95</td><td>$5,056.92</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>A half-point rate increase on a $300,000 30-year mortgage adds about $35,119 in interest. Shopping rates and improving your credit score before you borrow can be worth more than years of extra payments.</p>
+
+      <h2>5. What this calculator leaves out</h2>
+      <ul>
+        <li>Property taxes, homeowners insurance, HOA fees and PMI — add them to compare against a 28%–36% debt-to-income budget.</li>
+        <li>Closing costs, origination fees and points.</li>
+        <li>Adjustable-rate resets, interest-only periods and balloon payments.</li>
+        <li>Prepayment penalties or the lender's own rounding rules (results can differ by a few cents or dollars).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section wrap"><div class="article"><h2 class="section-title">Frequently asked questions</h2><div class="faq"><details><summary>How is a monthly loan payment calculated?</summary><div class="faq__a"><p>The calculator uses the standard fixed-rate amortization formula: <code>M = P × r(1+r)^n ÷ ((1+r)^n − 1)</code>, where P is the loan amount, r the monthly interest rate (APR ÷ 12) and n the number of monthly payments. Each payment covers that month's interest plus whatever principal is left — early payments are mostly interest, later ones mostly principal. If the rate is 0%, the payment is simply P ÷ n.</p></div></details><details><summary>Does paying a little extra each month really make a difference?</summary><div class="faq__a"><p>Yes. Extra payments go straight to principal, so every dollar you add stops accruing interest for the rest of the term. On a $300,000 loan at 6% for 30 years, adding $200 a month cuts the payoff time from 360 to 279 months (almost 7 years earlier) and saves about $91,173 in interest. Even $50 or $100 a month makes a noticeable dent over a long term.</p></div></details><details><summary>What is not included in the monthly payment?</summary><div class="faq__a"><p>This is the principal-and-interest payment only. A real mortgage payment often also includes property taxes, homeowners insurance, HOA dues and, if your down payment is below 20%, private mortgage insurance (PMI). Closing costs and origination fees are not included either. Budget for those separately — the 28% affordability rule usually refers to the total housing payment including taxes and insurance.</p></div></details><details><summary>What is the difference between APR and interest rate?</summary><div class="faq__a"><p>The interest rate is the cost of borrowing the principal. The APR (annual percentage rate) also folds in lender fees and points, so it is usually slightly higher and is the better number for comparing loan offers. This calculator treats the APR as the interest rate on the balance; if your quoted APR includes large fees, the effective rate you pay can differ slightly from the lender's amortization schedule.</p></div></details><details><summary>Is a 15-year or a 30-year term better?</summary><div class="faq__a"><p>A 15-year loan has a higher monthly payment but far less total interest: $300,000 at 6% costs about $347,515 in interest over 30 years versus about $155,683 over 15 years. A 30-year term keeps the payment affordable but costs more overall. To compare, run the 30-year loan once with no extra payment and once with an extra payment that matches the 15-year payment ($2,531.57 − $1,798.65 ≈ $733 extra) — the calculator will show how close you get to 15-year savings while keeping the flexibility of the longer term.</p></div></details></div></div></section>
+  <section class="section wrap"><div class="article"><h2 class="section-title">More calculators</h2><div class="related-grid"><a class="related-link" href="../compound-interest/">Compound Interest Calculator<small>See what investing instead of prepaying could earn</small></a><a class="related-link" href="../salary-to-hourly/">Salary to Hourly Calculator<small>Translate the payment into working hours</small></a><a class="related-link" href="../freelance-rate/">Freelance Rate & Margin Calculator<small>Set income goals that cover your payments</small></a></div></div></section>
+  <div class="wrap"><aside class="ad-slot" data-ad-key="bottom" aria-label="Advertisement"><div class="ad-slot__placeholder">Advertisement</div></aside></div>
+</main>
+
+<footer class="site-footer"><div class="wrap"><div class="footer-grid"><div><div class="footer-brand"><a href="../../en/" style="color:inherit">CalcHub</a></div><p class="footer-text">CalcHub provides free, fast calculators for everyday money decisions — compound interest, loans, pay, and freelance rates. Every calculation runs in your browser; nothing you type is sent to a server.</p></div><div><div class="footer-title">Site</div><ul class="footer-list"><li><a href="../../en/">All calculators</a></li><li><a href="../../en/about/">About</a></li><li><a href="../../en/privacy/">Privacy Policy</a></li><li><a href="../../en/terms/">Terms of Use</a></li><li><a href="../../en/contact/">Contact</a></li></ul></div><div><div class="footer-title">Disclaimer</div><p class="footer-text">Results are estimates based on the inputs you provide and published rules, and are not legal, tax, or financial advice.</p></div></div><div class="footer-bottom"><span>© 2026 CalcHub</span><span>All calculations run locally in your browser.</span></div></div></footer>
+<script src="../../assets/js/core.js" defer></script>
+<script src="../../assets/js/site.js" defer></script>
+<script src="../../assets/js/chart.js" defer></script>
+<script src="../../assets/js/en-loan.js" defer></script>
+<script src="../../assets/js/ads.js" defer></script>
+</body>
+</html>
