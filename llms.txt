@@ -1,6 +1,6 @@
 # CalcHub — Free Korean & English Money Calculators
 
-> CalcHub is a static site of free, browser-only calculators. Korean pages (/ko/) cover Korean statutory rules (2027 minimum wage, weekly holiday allowance, four insurances, savings tax, 2026 year-end credit-card income deduction). English pages (/en/) cover compound interest, loan/mortgage payments, salary↔hourly conversion and freelance rates. No account, no tracking of calculator inputs.
+> CalcHub is a static site of free, browser-only calculators. Korean pages (/ko/) cover Korean statutory rules (2027 minimum wage, weekly holiday allowance, four insurances, savings tax, 2026 year-end credit-card income deduction, 2027 monthly-rent tax credit, 2027 earned income tax credit). English pages (/en/) cover compound interest, loan/mortgage payments, salary↔hourly conversion and freelance rates. No account, no tracking of calculator inputs.
 
 All calculations run client-side in JavaScript. Results are estimates, not legal, tax or financial advice.
 
@@ -10,6 +10,8 @@ All calculations run client-side in JavaScript. Results are estimates, not legal
 - [대출 이자·원리금 상환 계산기](https://dho8170542.github.io/ko/loan-calculator/): 원리금균등·원금균등·만기일시 상환 방식의 월 납입금, 총 이자, 연차별 스케줄, 잔액 차트.
 - [복리·적금 만기 수령액 계산기](https://dho8170542.github.io/ko/savings-calculator/): 월 복리·단리 적금식, 일반과세 15.4%·세금우대 9.5%·비과세 비교.
 - [신용카드·체크카드 연말정산 소득공제 계산기](https://dho8170542.github.io/ko/card-tax-calculator/): 2026년 귀속 조세특례제한법 제126조의2 — 총급여 25% 문턱, 공제율(15/30/40%), 자녀 수 한도, 추가공제.
+- [2027 월세 세액공제 계산기](https://dho8170542.github.io/ko/rent-credit-calculator/): 조세특례제한법 제95조의2(2027.1.1. 시행) — 2027년 지급분부터 연 1,400만 원 한도·청년 17%(2027~2029년 지급분), 총급여 5,500만 원 이하 17%·5,500만~8,000만 원 15%, 2026년 귀속(1,000만 원 한도)과 비교.
+- [2027 근로장려금 모의계산기](https://dho8170542.github.io/ko/eitc-calculator/): 조세특례제한법 제100조의3·제100조의5(2027.1.1. 시행) — 2027년 소득분 단독 2,600만·180만, 홑벌이 3,700만·310만, 맞벌이 5,200만·360만 원(2026년 소득분 비교), 재산 1.7억~2.4억 원 50% 감액.
 
 ## English calculators (/en/)
 

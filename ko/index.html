@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CalcHub — 무료 생활 계산기 | 최저임금·대출·적금·카드 소득공제</title>
-<meta name="description" content="2027 최저임금·주휴수당 실수령액, 대출 이자·상환, 복리·적금 만기 수령액, 신용카드·체크카드 연말정산 소득공제를 계산하는 무료 도구 4종. 가입 없이 브라우저에서 바로 계산합니다.">
+<title>CalcHub — 무료 생활 계산기 | 최저임금·대출·적금·카드 소득공제·월세 세액공제·근로장려금</title>
+<meta name="description" content="2027 최저임금·주휴수당 실수령액, 대출 이자·상환, 복리·적금 만기 수령액, 신용카드·체크카드 연말정산 소득공제, 2027 월세 세액공제, 2027 근로장려금 모의계산까지 무료 도구 6종. 가입 없이 브라우저에서 바로 계산합니다.">
 <link rel="canonical" href="https://dho8170542.github.io/ko/">
 <link rel="alternate" hreflang="ko" href="https://dho8170542.github.io/ko/">
 <link rel="alternate" hreflang="en" href="https://dho8170542.github.io/en/">
@@ -12,8 +12,8 @@
 <meta name="robots" content="index,follow">
 <meta property="og:site_name" content="CalcHub">
 <meta property="og:type" content="website">
-<meta property="og:title" content="CalcHub — 무료 생활 계산기 | 최저임금·대출·적금·카드 소득공제">
-<meta property="og:description" content="2027 최저임금·주휴수당 실수령액, 대출 이자·상환, 복리·적금 만기 수령액, 신용카드·체크카드 연말정산 소득공제를 계산하는 무료 도구 4종. 가입 없이 브라우저에서 바로 계산합니다.">
+<meta property="og:title" content="CalcHub — 무료 생활 계산기 | 최저임금·대출·적금·카드 소득공제·월세 세액공제·근로장려금">
+<meta property="og:description" content="2027 최저임금·주휴수당 실수령액, 대출 이자·상환, 복리·적금 만기 수령액, 신용카드·체크카드 연말정산 소득공제, 2027 월세 세액공제, 2027 근로장려금 모의계산까지 무료 도구 6종. 가입 없이 브라우저에서 바로 계산합니다.">
 <meta property="og:url" content="https://dho8170542.github.io/ko/">
 <meta property="og:image" content="https://dho8170542.github.io/assets/img/og-cover.png">
 <meta property="og:image:width" content="1200">
@@ -21,8 +21,8 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="CalcHub — 무료 생활 계산기 | 최저임금·대출·적금·카드 소득공제">
-<meta name="twitter:description" content="2027 최저임금·주휴수당 실수령액, 대출 이자·상환, 복리·적금 만기 수령액, 신용카드·체크카드 연말정산 소득공제를 계산하는 무료 도구 4종. 가입 없이 브라우저에서 바로 계산합니다.">
+<meta name="twitter:title" content="CalcHub — 무료 생활 계산기 | 최저임금·대출·적금·카드 소득공제·월세 세액공제·근로장려금">
+<meta name="twitter:description" content="2027 최저임금·주휴수당 실수령액, 대출 이자·상환, 복리·적금 만기 수령액, 신용카드·체크카드 연말정산 소득공제, 2027 월세 세액공제, 2027 근로장려금 모의계산까지 무료 도구 6종. 가입 없이 브라우저에서 바로 계산합니다.">
 <meta name="twitter:image" content="https://dho8170542.github.io/assets/img/og-cover.png">
 <meta name="theme-color" content="#0f766e">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
@@ -33,9 +33,9 @@
 <!-- Google AdSense publisher script (site verification & ad serving, ca-pub-5063336541444741). Ad units are toggled in assets/js/ads.js (enabled). -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5063336541444741" crossorigin="anonymous"></script>
 <script>(function(){try{var t=localStorage.getItem('calchub-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"계산 결과가 실제 급여명세서나 은행 상환액과 똑같나요?","acceptedAnswer":{"@type":"Answer","text":"계산기는 공개된 요율과 공식을 그대로 적용하지만 추정치 입니다. 실제 금액은 회사의 급여 처리(비과세 수당·간이세액표·상여), 금융기관의 우대금리·중도상환·거치기간, 개인의 공제 항목에 따라 달라질 수 있습니다. 각 페이지의 가정과 공식을 확인하고, 최종 금액은 급여명세서·금융기관 안내를 기준으로 판단하시기 바랍니다."}},{"@type":"Question","name":"입력한 정보(연봉, 대출금액 등)가 저장되거나 전송되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 모든 계산은 방문한 브라우저 안에서만 JavaScript로 처리되며, 입력값은 서버로 전송되지 않고 어디에도 저장되지 않습니다. 다크 모드 설정만 브라우저의 localStorage에 남습니다."}},{"@type":"Question","name":"2026~2027년 기준은 언제, 어떻게 반영하나요?","acceptedAnswer":{"@type":"Answer","text":"최저임금은 고용노동부 고시(제2026-60호, 2027년 시급 10,700원), 4대보험은 2027년 요율(국민연금 10%·건강보험 7.19% 동결·장기요양 0.9994%), 카드 소득공제는 2026년 귀속 조세특례제한법 제126조의2를 기준으로 합니다. 제도가 바뀌면 기준일과 함께 각 페이지를 갱신하고, 페이지 하단에 기준일을 표시합니다."}},{"@type":"Question","name":"모바일에서도 사용할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 모바일 우선 반응형으로 설계했고, 다크 모드 토글과 큰 터치 영역을 지원합니다. iOS Safari·Android Chrome 등 최신 브라우저에서 동작합니다."}},{"@type":"Question","name":"광고가 계산 결과에 영향을 주나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 광고 슬롯은 페이지 레이아웃의 지정된 자리에만 표시되며, 계산 공식과 결과에는 영향을 주지 않습니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"계산 결과가 실제 급여명세서나 은행 상환액과 똑같나요?","acceptedAnswer":{"@type":"Answer","text":"계산기는 공개된 요율과 공식을 그대로 적용하지만 추정치 입니다. 실제 금액은 회사의 급여 처리(비과세 수당·간이세액표·상여), 금융기관의 우대금리·중도상환·거치기간, 개인의 공제 항목에 따라 달라질 수 있습니다. 각 페이지의 가정과 공식을 확인하고, 최종 금액은 급여명세서·금융기관 안내를 기준으로 판단하시기 바랍니다."}},{"@type":"Question","name":"입력한 정보(연봉, 대출금액 등)가 저장되거나 전송되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 모든 계산은 방문한 브라우저 안에서만 JavaScript로 처리되며, 입력값은 서버로 전송되지 않고 어디에도 저장되지 않습니다. 다크 모드 설정만 브라우저의 localStorage에 남습니다."}},{"@type":"Question","name":"2026~2027년 기준은 언제, 어떻게 반영하나요?","acceptedAnswer":{"@type":"Answer","text":"최저임금은 고용노동부 고시(제2026-60호, 2027년 시급 10,700원), 4대보험은 2027년 요율(국민연금 10%·건강보험 7.19% 동결·장기요양 0.9994%), 카드 소득공제는 2026년 귀속 조세특례제한법 제126조의2, 월세 세액공제·근로장려금은 2026.12.22. 공포된 2027년 개정 조세특례제한법을 기준으로 합니다. 제도가 바뀌면 기준일과 함께 각 페이지를 갱신하고, 페이지 하단에 기준일을 표시합니다."}},{"@type":"Question","name":"모바일에서도 사용할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 모바일 우선 반응형으로 설계했고, 다크 모드 토글과 큰 터치 영역을 지원합니다. iOS Safari·Android Chrome 등 최신 브라우저에서 동작합니다."}},{"@type":"Question","name":"광고가 계산 결과에 영향을 주나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 광고 슬롯은 페이지 레이아웃의 지정된 자리에만 표시되며, 계산 공식과 결과에는 영향을 주지 않습니다."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"CalcHub","url":"https://dho8170542.github.io/","inLanguage":"ko","description":"Free Korean and English calculators for wages, loans, savings, tax deductions, compound interest, salaries and freelance rates.","publisher":{"@type":"Organization","name":"CalcHub","url":"https://dho8170542.github.io/"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"CalcHub 한국어 무료 계산기","itemListElement":[{"@type":"ListItem","position":1,"name":"2027 최저임금·주휴수당·실수령액 계산기","url":"https://dho8170542.github.io/ko/wage-calculator/"},{"@type":"ListItem","position":2,"name":"대출 이자·원리금 상환 계산기","url":"https://dho8170542.github.io/ko/loan-calculator/"},{"@type":"ListItem","position":3,"name":"복리·적금 만기 수령액 계산기","url":"https://dho8170542.github.io/ko/savings-calculator/"},{"@type":"ListItem","position":4,"name":"신용카드·체크카드 연말정산 소득공제 계산기","url":"https://dho8170542.github.io/ko/card-tax-calculator/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"CalcHub 한국어 무료 계산기","itemListElement":[{"@type":"ListItem","position":1,"name":"2027 최저임금·주휴수당·실수령액 계산기","url":"https://dho8170542.github.io/ko/wage-calculator/"},{"@type":"ListItem","position":2,"name":"대출 이자·원리금 상환 계산기","url":"https://dho8170542.github.io/ko/loan-calculator/"},{"@type":"ListItem","position":3,"name":"복리·적금 만기 수령액 계산기","url":"https://dho8170542.github.io/ko/savings-calculator/"},{"@type":"ListItem","position":4,"name":"신용카드·체크카드 연말정산 소득공제 계산기","url":"https://dho8170542.github.io/ko/card-tax-calculator/"},{"@type":"ListItem","position":5,"name":"2027 월세 세액공제 계산기","url":"https://dho8170542.github.io/ko/rent-credit-calculator/"},{"@type":"ListItem","position":6,"name":"2027 근로장려금 모의계산기","url":"https://dho8170542.github.io/ko/eitc-calculator/"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">본문으로 건너뛰기</a><header class="site-header"><div class="wrap header-inner"><a class="brand" href="../ko/"><svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="url(#bg)"/><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#115e8c"/></linearGradient></defs><rect x="9" y="8" width="22" height="9" rx="2.5" fill="#fff" fill-opacity=".92"/><rect x="9" y="20" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="16.9" y="20" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="24.8" y="20" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="9" y="27.2" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="16.9" y="27.2" width="6.2" height="5.4" rx="1.6" fill="#fff" fill-opacity=".85"/><rect x="24.8" y="27.2" width="6.2" height="5.4" rx="1.6" fill="#2dd4bf"/></svg><span>CalcHub</span><span class="brand__tag"><span>무료 생활</span><span>계산기</span></span></a><nav class="site-nav" id="site-nav" aria-label="주요 메뉴"><a href="../ko/" aria-current="page">계산기</a><a href="../ko/about/">소개</a><a href="../ko/contact/">문의</a></nav><div class="header-actions"><a class="lang-switch" href="../en/" hreflang="en" lang="en">한국어</a><button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" data-label-dark="다크 모드로 전환" data-label-light="라이트 모드로 전환" aria-label="다크 모드로 전환"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header>
@@ -44,7 +44,7 @@
   <section class="hero wrap">
     <span class="eyebrow">무료 생활 계산기</span>
     <h1>생활비 계산, 30초면 끝납니다</h1>
-    <p class="lede">최저임금·주휴수당부터 대출 이자, 적금 만기 수령액, 연말정산 카드 소득공제까지 — 2026~2027년 공식 기준을 반영한 무료 계산기 4종. 회원가입 없이, 입력값은 브라우저 밖으로 나가지 않습니다.</p>
+    <p class="lede">최저임금·주휴수당부터 대출 이자, 적금 만기 수령액, 연말정산 카드 소득공제, 2027 월세 세액공제와 근로장려금까지 — 2026~2027년 공식 기준을 반영한 무료 계산기 6종. 회원가입 없이, 입력값은 브라우저 밖으로 나가지 않습니다.</p>
   </section>
 
   <section class="section wrap">
@@ -54,6 +54,8 @@
 <a class="calc-card" href="loan-calculator/"><span class="calc-card__icon" aria-hidden="true">🏦</span><span class="calc-card__title">대출 이자·원리금 상환 계산기</span><span class="calc-card__desc">대출원금·연이자율·기간을 넣고 원리금균등·원금균등·만기일시 세 가지 상환 방식의 월 납입금과 총 이자를 비교합니다.</span><span class="calc-card__cta">계산하기 →</span></a>
 <a class="calc-card" href="savings-calculator/"><span class="calc-card__icon" aria-hidden="true">💰</span><span class="calc-card__title">복리·적금 만기 수령액 계산기</span><span class="calc-card__desc">목돈과 월 납입액, 금리, 기간으로 세전·일반과세(15.4%)·세금우대(9.5%)·비과세 만기 수령액을 비교합니다. 단리 적금식도 지원.</span><span class="calc-card__cta">계산하기 →</span></a>
 <a class="calc-card" href="card-tax-calculator/"><span class="calc-card__icon" aria-hidden="true">💳</span><span class="calc-card__title">신용카드·체크카드 연말정산 소득공제 계산기</span><span class="calc-card__desc">총급여 25% 문턱을 차감한 뒤 결제수단별 공제율(신용 15%·체크 30%·전통시장·대중교통 40%)과 기본·추가 한도, 자녀 가산까지 계산합니다.</span><span class="calc-card__cta">계산하기 →</span></a>
+<a class="calc-card" href="rent-credit-calculator/"><span class="calc-card__icon" aria-hidden="true">🏠</span><span class="calc-card__title">2027 월세 세액공제 계산기</span><span class="calc-card__desc">2027년 지급분부터 연 1,400만 원 한도·청년 17%. 월세·개월 수·총급여 구간으로 예상 세액공제액과 2026년 귀속과의 차이를 계산합니다.</span><span class="calc-card__cta">계산하기 →</span></a>
+<a class="calc-card" href="eitc-calculator/"><span class="calc-card__icon" aria-hidden="true">💵</span><span class="calc-card__title">2027 근로장려금 모의계산기</span><span class="calc-card__desc">단독 2,600만·홑벌이 3,700만·맞벌이 5,200만 원 기준. 소득과 재산 합계액으로 2027년 소득분 근로장려금 예상액과 2026년 소득분 비교를 보여 줍니다.</span><span class="calc-card__cta">계산하기 →</span></a>
     </div>
   </section>
 
@@ -65,7 +67,7 @@
       <div class="calc-grid" style="margin-top:18px">
         <div class="calc-card" style="cursor:default"><span class="calc-card__icon" aria-hidden="true">📐</span><span class="calc-card__title">공식이 보이는 계산기</span><span class="calc-card__desc">각 페이지에 공식, 계산 예시, 적용 기준일과 출처를 적었습니다.</span></div>
         <div class="calc-card" style="cursor:default"><span class="calc-card__icon" aria-hidden="true">🔒</span><span class="calc-card__title">입력값 미수집</span><span class="calc-card__desc">연봉·대출금액 같은 민감한 숫자는 서버로 보내지 않고 브라우저에서만 계산합니다.</span></div>
-        <div class="calc-card" style="cursor:default"><span class="calc-card__icon" aria-hidden="true">🗓️</span><span class="calc-card__title">2026~2027 기준 반영</span><span class="calc-card__desc">2027년 최저임금 10,700원, 2027년 4대보험 요율, 2026년 귀속 카드 소득공제 한도를 반영했습니다.</span></div>
+        <div class="calc-card" style="cursor:default"><span class="calc-card__icon" aria-hidden="true">🗓️</span><span class="calc-card__title">2026~2027 기준 반영</span><span class="calc-card__desc">2027년 최저임금 10,700원, 2027년 4대보험 요율, 2026년 귀속 카드 소득공제 한도, 2027년 월세 세액공제(1,400만 원)·근로장려금 개정 기준을 반영했습니다.</span></div>
       </div>
     </div>
   </section>
@@ -73,7 +75,7 @@
   <section class="section wrap">
     <div class="article">
       <h2 class="section-title">자주 묻는 질문</h2>
-      <div class="faq"><details><summary>계산 결과가 실제 급여명세서나 은행 상환액과 똑같나요?</summary><div class="faq__a"><p>계산기는 공개된 요율과 공식을 그대로 적용하지만 <strong>추정치</strong>입니다. 실제 금액은 회사의 급여 처리(비과세 수당·간이세액표·상여), 금융기관의 우대금리·중도상환·거치기간, 개인의 공제 항목에 따라 달라질 수 있습니다. 각 페이지의 가정과 공식을 확인하고, 최종 금액은 급여명세서·금융기관 안내를 기준으로 판단하시기 바랍니다.</p></div></details><details><summary>입력한 정보(연봉, 대출금액 등)가 저장되거나 전송되나요?</summary><div class="faq__a"><p>아니요. 모든 계산은 방문한 브라우저 안에서만 JavaScript로 처리되며, 입력값은 서버로 전송되지 않고 어디에도 저장되지 않습니다. 다크 모드 설정만 브라우저의 localStorage에 남습니다.</p></div></details><details><summary>2026~2027년 기준은 언제, 어떻게 반영하나요?</summary><div class="faq__a"><p>최저임금은 고용노동부 고시(제2026-60호, 2027년 시급 10,700원), 4대보험은 2027년 요율(국민연금 10%·건강보험 7.19% 동결·장기요양 0.9994%), 카드 소득공제는 2026년 귀속 조세특례제한법 제126조의2를 기준으로 합니다. 제도가 바뀌면 기준일과 함께 각 페이지를 갱신하고, 페이지 하단에 기준일을 표시합니다.</p></div></details><details><summary>모바일에서도 사용할 수 있나요?</summary><div class="faq__a"><p>네. 모바일 우선 반응형으로 설계했고, 다크 모드 토글과 큰 터치 영역을 지원합니다. iOS Safari·Android Chrome 등 최신 브라우저에서 동작합니다.</p></div></details><details><summary>광고가 계산 결과에 영향을 주나요?</summary><div class="faq__a"><p>아니요. 광고 슬롯은 페이지 레이아웃의 지정된 자리에만 표시되며, 계산 공식과 결과에는 영향을 주지 않습니다.</p></div></details></div>
+      <div class="faq"><details><summary>계산 결과가 실제 급여명세서나 은행 상환액과 똑같나요?</summary><div class="faq__a"><p>계산기는 공개된 요율과 공식을 그대로 적용하지만 <strong>추정치</strong>입니다. 실제 금액은 회사의 급여 처리(비과세 수당·간이세액표·상여), 금융기관의 우대금리·중도상환·거치기간, 개인의 공제 항목에 따라 달라질 수 있습니다. 각 페이지의 가정과 공식을 확인하고, 최종 금액은 급여명세서·금융기관 안내를 기준으로 판단하시기 바랍니다.</p></div></details><details><summary>입력한 정보(연봉, 대출금액 등)가 저장되거나 전송되나요?</summary><div class="faq__a"><p>아니요. 모든 계산은 방문한 브라우저 안에서만 JavaScript로 처리되며, 입력값은 서버로 전송되지 않고 어디에도 저장되지 않습니다. 다크 모드 설정만 브라우저의 localStorage에 남습니다.</p></div></details><details><summary>2026~2027년 기준은 언제, 어떻게 반영하나요?</summary><div class="faq__a"><p>최저임금은 고용노동부 고시(제2026-60호, 2027년 시급 10,700원), 4대보험은 2027년 요율(국민연금 10%·건강보험 7.19% 동결·장기요양 0.9994%), 카드 소득공제는 2026년 귀속 조세특례제한법 제126조의2, 월세 세액공제·근로장려금은 2026.12.22. 공포된 2027년 개정 조세특례제한법을 기준으로 합니다. 제도가 바뀌면 기준일과 함께 각 페이지를 갱신하고, 페이지 하단에 기준일을 표시합니다.</p></div></details><details><summary>모바일에서도 사용할 수 있나요?</summary><div class="faq__a"><p>네. 모바일 우선 반응형으로 설계했고, 다크 모드 토글과 큰 터치 영역을 지원합니다. iOS Safari·Android Chrome 등 최신 브라우저에서 동작합니다.</p></div></details><details><summary>광고가 계산 결과에 영향을 주나요?</summary><div class="faq__a"><p>아니요. 광고 슬롯은 페이지 레이아웃의 지정된 자리에만 표시되며, 계산 공식과 결과에는 영향을 주지 않습니다.</p></div></details></div>
     </div>
   </section>
   <div class="wrap"><aside class="ad-slot" data-ad-key="bottom" aria-label="광고"><div class="ad-slot__placeholder">광고 영역 · Advertisement</div></aside></div>

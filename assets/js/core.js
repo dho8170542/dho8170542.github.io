@@ -17,7 +17,7 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
 
-  var VERSION = '1.0.0';
+  var VERSION = '1.1.0';
 
   /* ------------------------------------------------------------------ */
   /* Shared helpers                                                      */
@@ -497,6 +497,163 @@
   }
 
   /* ------------------------------------------------------------------ */
+  /* 4b. KR monthly-rent tax credit (월세 세액공제, 조특법 §95의2)        */
+  /* ------------------------------------------------------------------ */
+
+  var RENT_CREDIT = {
+    2026: { cap: 10000000, lowRate: 0.17, baseRate: 0.15, youthRate: false },
+    2027: { cap: 14000000, lowRate: 0.17, baseRate: 0.15, youthRate: true }
+  };
+
+  function rentCreditYear(monthlyRent, months, band, youth, year) {
+    var spec = RENT_CREDIT[year] || RENT_CREDIT[2027];
+    var annualRent = monthlyRent * months;
+    var eligible = band === 'le5500' || band === 'le8000';
+    var rate = 0;
+    var youthBoost = false;
+    if (band === 'le5500') {
+      rate = spec.lowRate; // 총급여 5,500만 원 이하: 17%
+    } else if (band === 'le8000') {
+      if (spec.youthRate && youth) { rate = spec.lowRate; youthBoost = true; } // 2027~2029 지급분 청년 17%
+      else rate = spec.baseRate;
+    }
+    var recognized = eligible ? Math.min(annualRent, spec.cap) : 0;
+    var credit = eligible ? Math.round(recognized * rate) : 0;
+    return {
+      year: year,
+      cap: spec.cap,
+      annualRent: annualRent,
+      recognized: recognized,
+      rate: rate,
+      youthBoost: youthBoost,
+      eligible: eligible,
+      credit: credit
+    };
+  }
+
+  function rentCreditKR(input) {
+    var inp = input || {};
+    var monthlyRent = Math.max(0, num(inp.monthlyRent, 0));
+    var months = clamp(num(inp.months, 12), 0, 12);
+    var band = inp.salaryBand === 'le8000' || inp.salaryBand === 'over8000' ? inp.salaryBand : 'le5500';
+    var youth = !!inp.youth;
+    var year = num(inp.year, 2027) === 2026 ? 2026 : 2027;
+
+    var y2026 = rentCreditYear(monthlyRent, months, band, youth, 2026);
+    var y2027 = rentCreditYear(monthlyRent, months, band, youth, 2027);
+    var cur = year === 2026 ? y2026 : y2027;
+    var monthCount = months > 0 ? months : 0;
+
+    return {
+      year: year,
+      monthlyRent: monthlyRent,
+      months: monthCount,
+      salaryBand: band,
+      youth: youth,
+      eligible: cur.eligible,
+      cap: cur.cap,
+      annualRent: cur.annualRent,
+      recognized: cur.recognized,
+      rate: cur.rate,
+      youthBoost: cur.youthBoost,
+      credit: cur.credit,
+      monthlyCredit: cur.credit / 12,
+      capped: cur.eligible && cur.annualRent > cur.cap,
+      y2026: y2026,
+      y2027: y2027,
+      diff: y2027.credit - y2026.credit,
+      maxCredit2026: Math.round(RENT_CREDIT[2026].cap * RENT_CREDIT[2026].lowRate), // 1,700,000
+      maxCredit2027: Math.round(RENT_CREDIT[2027].cap * RENT_CREDIT[2027].lowRate)  // 2,380,000
+    };
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* 4c. KR earned income tax credit (근로장려금, 조특법 §100조의3·의5)   */
+  /* ------------------------------------------------------------------ */
+
+  var EITC = {
+    2026: {
+      single:       { threshold: 22000000, max: 1650000, riseEnd: 4000000, flatEnd: 9000000 },
+      singleEarner: { threshold: 32000000, max: 2850000, riseEnd: 7000000, flatEnd: 14000000 },
+      dual:         { threshold: 44000000, max: 3300000, riseEnd: 8000000, flatEnd: 17000000 }
+    },
+    2027: {
+      single:       { threshold: 26000000, max: 1800000, riseEnd: 4000000, flatEnd: 9000000 },
+      singleEarner: { threshold: 37000000, max: 3100000, riseEnd: 7000000, flatEnd: 14000000 },
+      dual:         { threshold: 52000000, max: 3600000, riseEnd: 8000000, flatEnd: 18000000 }
+    }
+  };
+  var EITC_ASSET_CUTOFF = 240000000;   // 2억 4천만 원 이상: 지급 제외
+  var EITC_ASSET_HALF = 170000000;     // 1억 7천만~2억 4천만 미만: 50% 감액
+
+  function eitcYear(income, household, assets, year) {
+    var table = EITC[year] || EITC[2027];
+    var key = household === 'singleEarner' || household === 'dual' ? household : 'single';
+    var spec = table[key];
+    var phase = 'none';
+    var raw = 0;
+    if (income <= 0) {
+      phase = 'zero'; raw = 0;
+    } else if (income >= spec.threshold) {
+      phase = 'over'; raw = 0;
+    } else if (income < spec.riseEnd) {
+      phase = 'rising'; raw = spec.max * income / spec.riseEnd;
+    } else if (income < spec.flatEnd) {
+      phase = 'flat'; raw = spec.max;
+    } else {
+      phase = 'declining'; raw = spec.max * (spec.threshold - income) / (spec.threshold - spec.flatEnd);
+    }
+    var reductionRate = assets >= EITC_ASSET_CUTOFF ? 0 : (assets >= EITC_ASSET_HALF ? 0.5 : 1);
+    var payout = Math.round(raw * reductionRate);
+    return {
+      year: year,
+      household: key,
+      income: income,
+      assets: assets,
+      threshold: spec.threshold,
+      max: spec.max,
+      riseEnd: spec.riseEnd,
+      flatEnd: spec.flatEnd,
+      phase: phase,
+      raw: raw,
+      reductionRate: reductionRate,
+      reductionAmount: Math.round(raw - payout),
+      payout: payout
+    };
+  }
+
+  function eitcKR(input) {
+    var inp = input || {};
+    var income = Math.max(0, num(inp.totalIncome, 0));
+    var assets = Math.max(0, num(inp.assets, 0));
+    var household = inp.household === 'singleEarner' || inp.household === 'dual' ? inp.household : 'single';
+    var year = num(inp.year, 2027) === 2026 ? 2026 : 2027;
+
+    var y2026 = eitcYear(income, household, assets, 2026);
+    var y2027 = eitcYear(income, household, assets, 2027);
+    var cur = year === 2026 ? y2026 : y2027;
+
+    return {
+      year: year,
+      household: household,
+      income: income,
+      assets: assets,
+      threshold: cur.threshold,
+      max: cur.max,
+      riseEnd: cur.riseEnd,
+      flatEnd: cur.flatEnd,
+      phase: cur.phase,
+      raw: cur.raw,
+      reductionRate: cur.reductionRate,
+      reductionAmount: cur.reductionAmount,
+      payout: cur.payout,
+      y2026: y2026,
+      y2027: y2027,
+      diff: y2027.payout - y2026.payout
+    };
+  }
+
+  /* ------------------------------------------------------------------ */
   /* 5. EN compound interest                                             */
   /* ------------------------------------------------------------------ */
 
@@ -752,6 +909,10 @@
     loanKR: loanKR,
     savingsKR: savingsKR,
     cardTaxKR: cardTaxKR,
+    rentCreditKR: rentCreditKR,
+    eitcKR: eitcKR,
+    RENT_CREDIT: RENT_CREDIT,
+    EITC: EITC,
     compoundEN: compoundEN,
     loanEN: loanEN,
     salaryEN: salaryEN,
